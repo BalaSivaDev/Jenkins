@@ -1,6 +1,8 @@
 pipeline {
-    agent {
-      label 'agent1'
+    agent any
+
+    options {
+            timeout(time: 1, unit: 'SECONDS')
     }
 
     stages {
