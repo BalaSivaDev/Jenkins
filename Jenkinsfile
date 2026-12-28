@@ -15,6 +15,7 @@ pipeline {
         stage('Test') {
             steps {
                 echo 'Testing..'
+                sh 'sleep 10'
             }
         }
         stage('Deploy') {
