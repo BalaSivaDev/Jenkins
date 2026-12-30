@@ -1,7 +1,7 @@
 pipeline {
     agent any
     parameters {
-        string(name: 'PERSONABC', defaultValue: 'Mr Jenkins', description: 'Who should I say hello to?')
+        string(name: 'PERSONABCDE', defaultValue: 'Mr Jenkins', description: 'Who should I say hello to?')
 
         text(name: 'BIOGRAPHY', defaultValue: '', description: 'Enter some information about the person')
 
@@ -14,7 +14,7 @@ pipeline {
     stages {
         stage('Example') {
             steps {
-                echo "Hello ${params.PERSONABC}"
+                echo "Hello ${params.PERSONABCDE}"
 
                 echo "Biography: ${params.BIOGRAPHY}"
 
