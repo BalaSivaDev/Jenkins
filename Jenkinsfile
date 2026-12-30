@@ -1,7 +1,7 @@
 pipeline {
     agent any
     parameters {
-        string(name: 'PERSONABCDE', defaultValue: 'Mr Jenkins', description: 'Who should I say hello to?')
+        string(name: 'PERSON', defaultValue: 'Mr Jenkins', description: 'Who should I say hello to?')
 
         text(name: 'BIOGRAPHY', defaultValue: '', description: 'Enter some information about the person')
 
@@ -11,10 +11,13 @@ pipeline {
 
         password(name: 'PASSWORD', defaultValue: 'SECRET', description: 'Enter a password')
     }
+    environment {
+	    deploy_to = 'production'
+    }
     stages {
         stage('Example') {
             steps {
-                echo "Hello ${params.PERSONABCDE}"
+                echo "Hello ${params.PERSON}"
 
                 echo "Biography: ${params.BIOGRAPHY}"
 
