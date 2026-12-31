@@ -3,7 +3,7 @@ pipeline {
 
     stages {
 
-        stage{
+        stage('build'){
             steps{
                 echo 'I am good'
             }
