@@ -5,10 +5,10 @@ pipeline {
         timeout(time: 5, unit: 'SECONDS')       
     }
      parameters{
-        string(name: 'PERSON', default value: 'Bala Siva', description:'Hi')
+        string(name: 'PERSON', defaultvalue: 'Bala Siva', description:'Hi')
      }
 
-     Stages {
+     stages {
 
         stage ('build') {
             steps {
