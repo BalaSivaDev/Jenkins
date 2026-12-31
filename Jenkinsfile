@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     options {
-        timeout(time: 5,unit:'SECOND')
+        timeout(time: 5,unit:'SECONDS')
     }
     parameters {
         string(name: 'PERSON', defaultValue: 'bala siva', description: 'hi')        
@@ -12,6 +12,7 @@ pipeline {
         stage ('build') {
             steps {
                 echo "this is build"
+                echo "hello ${params.PERSON}"
             }   
         
         }
