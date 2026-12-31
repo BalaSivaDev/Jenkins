@@ -1,28 +1,27 @@
 pipeline {
     agent any
-    parameters {
-        string(name: 'PERSON', defaultValue: 'Mr Jenkins', description: 'hello')
-    }
 
     options {
-        timeout(time: 5, unit: 'SECONDS')
-        disableConcurrentBuilds()
+        timeout(time: 5, unit: 'SECONDS')       
     }
-     stages{
+     parameters{
+        string(name: PERSON, default value: Bala Siva, description)
+     }
+
+     Stages {
 
         stage ('build') {
             steps {
-                echo 'this is build step'
-                echo "${params.PERSON}"
+                echo 'to build'
             }
         }
 
         stage ('test') {
             steps {
-                echo 'this is to test'
+                echo 'to test'
             }
         }
-
      }
+        
 
 }
