@@ -1,7 +1,7 @@
 pipeline {
     agent any 
     options{
-        timeout('time: 5, units:seconds')
+        timeout(time: 5, units:'SECONDS')
     }
     
     stages {
