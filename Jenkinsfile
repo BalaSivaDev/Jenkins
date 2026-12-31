@@ -1,12 +1,17 @@
 pipeline {
     agent any
-
     stages {
 
-        stage ('build') {
+        stage('build') {            
             steps {
-                echo 'I am healthy'
+                echo 'building the code'
             }
-        } 
+        }
+
+        stage('test') {
+            steps {
+                echo 'testing the code'
+            }
+        }
     }
 }
