@@ -1,5 +1,9 @@
 pipeline {
-    agent any
+    agent any 
+    options{
+        timeout('time: 5, units:seconds')
+    }
+    
     stages {
 
         stage('build') {            
@@ -11,6 +15,7 @@ pipeline {
         stage('test') {
             steps {
                 echo 'testing the code'
+                sh 'sleep 10'
             }
         }
     }
