@@ -1,8 +1,12 @@
 pipeline {
     agent any
+    parameters {
+        string(name: 'PERSON', defaultValue: 'Mr Jenkins', description: 'hello')
+    }
 
     options {
         timeout(time: 5, unit: 'SECONDS')
+        disableConcurentBuilds()
     }
      stages{
 
