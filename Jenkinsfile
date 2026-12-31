@@ -13,6 +13,7 @@ pipeline {
         stage ('build') {
             steps {
                 echo 'this is build step'
+                echo '$(param.PERSON)'
             }
         }
 
