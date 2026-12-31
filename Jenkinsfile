@@ -2,27 +2,24 @@ pipeline {
     agent any
 
     options {
-        timeout(time: 5, unit: 'SECONDS')       
+        timeout(time: 5,unit:'SECOND')
     }
-     parameters{
-        string(name: 'PERSON', defaultValue: 'Bala Siva', description:'Hi')
-     }
-
-     stages {
+    parameters {
+        string(name: 'PERSON', defaultValue: 'bala siva', description: 'hi')        
+    }
+    stages {
 
         stage ('build') {
             steps {
-                echo 'to build'
-                echo "hi ${params.PERSON}"
-            }
+                echo "this is build"
+            }   
+        
         }
 
         stage ('test') {
             steps {
-                echo 'to test'
+                echo "this is test"
             }
         }
-     }
-        
-
+    }
 }
